@@ -3,19 +3,20 @@ import { CHANNEL_LOGO, THEME_IMAGES } from '../utils/imageCatalog';
 import './MemoryGame.css';
 
 const REQUIRED_PAIRS = 12;
-const LANDSCAPE_COLUMNS = 6;
-const LANDSCAPE_ROWS = 4;
+const LANDSCAPE_COLUMNS = 8;
+const LANDSCAPE_ROWS = 3;
 const PORTRAIT_COLUMNS = 4;
 const PORTRAIT_ROWS = 6;
 
-const PAGE_PADDING = 16;
-const DEFAULT_GAP = 10;
-const COMPACT_GAP = 6;
-const DEFAULT_HEADER = 86;
-const DEFAULT_FOOTER = 76;
-const COMPACT_HEADER = 56;
-const COMPACT_FOOTER = 46;
+const PAGE_PADDING = 12;
+const DEFAULT_GAP = 7;
+const COMPACT_GAP = 4;
+const DEFAULT_HEADER = 56;
+const DEFAULT_FOOTER = 44;
+const COMPACT_HEADER = 40;
+const COMPACT_FOOTER = 30;
 const COMPACT_THRESHOLD = 72;
+const BOARD_SIZE_SCALE = 1;
 const FLIP_DELAY_MS = 850;
 
 function shuffle(array) {
@@ -57,7 +58,8 @@ function computeLayout() {
   const gap = compact ? COMPACT_GAP : DEFAULT_GAP;
   const headerSpace = compact ? COMPACT_HEADER : DEFAULT_HEADER;
   const footerSpace = compact ? COMPACT_FOOTER : DEFAULT_FOOTER;
-  const cardSize = Math.max(40, fitCardSize(headerSpace, footerSpace, gap));
+  const fittedCardSize = Math.max(40, fitCardSize(headerSpace, footerSpace, gap));
+  const cardSize = Math.max(40, Math.floor(fittedCardSize * BOARD_SIZE_SCALE));
 
   return {
     columns,
