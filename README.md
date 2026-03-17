@@ -1,3 +1,11 @@
+<img width="1919" height="876" alt="image" src="https://github.com/user-attachments/assets/adb45b00-1f1f-40c8-a196-6d89afe79bff" />
+
+<img width="1917" height="875" alt="image" src="https://github.com/user-attachments/assets/463d4003-5b3a-4b0a-8d08-355f9487ad8d" />
+
+
+
+
+
 # Programa da Letícia — Jogo da Memória
 
 Projeto React + Vite com jogo da memória full-screen, sem scroll, pensado para vídeos do canal.
