@@ -111,7 +111,13 @@
 }
 
 .memory-footer {
-  min-height: 1.35rem;
+  min-height: 3.2rem;
+  display: grid;
+  align-content: center;
+  gap: 0.28rem;
+}
+
+.memory-footer-top {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -120,6 +126,29 @@
   color: #5a447a;
   font-size: clamp(0.68rem, 1.1vw, 0.8rem);
   line-height: 1;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-credit {
+  margin: 0;
+  color: #6b5b7f;
+  font-size: clamp(0.62rem, 0.95vw, 0.74rem);
+  letter-spacing: 0.02em;
+}
+
+.footer-author {
+  color: #5d3d91;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-author:hover {
+  text-decoration: underline;
 }
 
 .memory-win {
@@ -157,9 +186,13 @@
 }
 
 .memory-page.compact .memory-footer {
-  min-height: 1.1rem;
+  min-height: 2.5rem;
   font-size: clamp(0.6rem, 0.95vw, 0.7rem);
   gap: 0.24rem;
+}
+
+.memory-page.compact .footer-credit {
+  font-size: clamp(0.56rem, 0.88vw, 0.66rem);
 }
 
 .memory-page.compact .memory-reset {
@@ -178,5 +211,9 @@
 
   .memory-footer {
     gap: 0.22rem;
+  }
+
+  .footer-credit {
+    text-align: center;
   }
 }

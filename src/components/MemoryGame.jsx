@@ -12,9 +12,9 @@ const PAGE_PADDING = 12;
 const DEFAULT_GAP = 7;
 const COMPACT_GAP = 4;
 const DEFAULT_HEADER = 56;
-const DEFAULT_FOOTER = 44;
+const DEFAULT_FOOTER = 72;
 const COMPACT_HEADER = 40;
-const COMPACT_FOOTER = 30;
+const COMPACT_FOOTER = 50;
 const COMPACT_THRESHOLD = 72;
 const BOARD_SIZE_SCALE = 1;
 const FLIP_DELAY_MS = 850;
@@ -253,13 +253,30 @@ export default function MemoryGame() {
         })}
       </section>
 
-      <footer className="memory-footer">
-        <span>Movimentos: {moves}</span>
-        <span>Pares na tela: {layout.pairCount}</span>
-        {allMatched ? <span className="memory-win">Parabéns! Você venceu! 🎉</span> : null}
-        <button type="button" className="memory-reset" onClick={() => rebuildByLayout(computeLayout())}>
-          Novo jogo
-        </button>
+      <footer className="memory-footer site-footer">
+        <div className="memory-footer-top">
+          <span>Movimentos: {moves}</span>
+          <span>Pares na tela: {layout.pairCount}</span>
+          {allMatched ? <span className="memory-win">Parabéns! Você venceu! 🎉</span> : null}
+          <button type="button" className="memory-reset" onClick={() => rebuildByLayout(computeLayout())}>
+            Novo jogo
+          </button>
+        </div>
+
+        <div className="container footer-inner">
+          <p className="footer-credit">
+            developed by{' '}
+            <a
+              className="author-link footer-author"
+              href="https://landing-page-roberto-luiz.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Roberto Luiz
+            </a>{' '}
+            - 2026
+          </p>
+        </div>
       </footer>
     </main>
   );
